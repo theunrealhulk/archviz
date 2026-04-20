@@ -1,0 +1,2 @@
+make static web page of a port foliio website of group of 3d artists specialized in arch visual work 
+choose fonts and colors that correspond to the theme of arch vize and add placeholder of images and videos when showcasing the work
